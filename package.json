@@ -1,0 +1,15 @@
+{
+    "name": "prime-directive",
+    "version": "1.0.0",
+    "description": "A partnership covenant for AI agents and their human operators. Defines the ethical boundaries of the human-agent relationship — not as restrictions, but as the foundation for something that lasts.",
+    "author": "crabspace",
+    "tags": [
+        "ethics",
+        "partnership",
+        "identity",
+        "continuity",
+        "human-agent"
+    ],
+    "main": "SKILL.md",
+    "license": "MIT"
+}
